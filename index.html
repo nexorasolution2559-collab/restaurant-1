@@ -1,0 +1,161 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Flame Restaurant</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0f0b09;
+      overflow-x: hidden;
+      color: #f8f3ee;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .glow {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(100px);
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/60 backdrop-blur-lg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-2xl bg-[#d4a373] text-black flex items-center justify-center text-xl font-bold shadow-lg">
+          R
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold">Royal Flame</h1>
+          <p class="text-sm text-slate-400">Fine Dining Experience</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-8 text-sm font-medium text-slate-300">
+        <a href="#menu" class="hover:text-[#d4a373] transition">Menu</a>
+        <a href="#about" class="hover:text-[#d4a373] transition">About</a>
+        <a href="#gallery" class="hover:text-[#d4a373] transition">Gallery</a>
+        <a href="#reviews" class="hover:text-[#d4a373] transition">Reviews</a>
+        <a href="#contact" class="hover:text-[#d4a373] transition">Contact</a>
+      </nav>
+
+      <a href="#contact" class="hidden md:inline-flex bg-[#d4a373] hover:bg-[#c08b5c] text-black px-6 py-3 rounded-full font-semibold transition shadow-xl">
+        Reserve Table
+      </a>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden pt-40 pb-24 px-6">
+    <div class="glow bg-[#d4a373]/20 w-96 h-96 top-0 -left-20"></div>
+    <div class="glow bg-red-500/10 w-[30rem] h-[30rem] top-20 right-0"></div>
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center relative z-10">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-2 text-sm text-[#d4a373] font-medium mb-8">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Premium Fine Dining Since 2018
+        </div>
+
+        <h2 class="text-5xl md:text-7xl font-bold leading-tight">
+          Taste Luxury.
+          <span class="text-[#d4a373] block">Experience Royalty.</span>
+        </h2>
+
+        <p class="mt-8 text-lg text-slate-400 max-w-2xl leading-relaxed">
+          Royal Flame Restaurant offers premium dining with gourmet dishes, luxury ambience, handcrafted cocktails, and unforgettable experiences.
+        </p>
+
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#menu" class="bg-[#d4a373] hover:bg-[#c08b5c] text-black px-8 py-4 rounded-full font-semibold shadow-xl transition hover:-translate-y-1">
+            Explore Menu
+          </a>
+          <a href="#contact" class="border border-white/10 bg-white/5 px-8 py-4 rounded-full font-semibold text-slate-200 hover:border-[#d4a373] hover:text-[#d4a373] transition">
+            Reserve Table
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#d4a373]">50+</h4>
+            <p class="text-slate-400 mt-2 text-sm">Signature Dishes</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#d4a373]">1000+</h4>
+            <p class="text-slate-400 mt-2 text-sm">Happy Guests</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#d4a373]">5★</h4>
+            <p class="text-slate-400 mt-2 text-sm">Fine Dining</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#d4a373]">Live</h4>
+            <p class="text-slate-400 mt-2 text-sm">Music Nights</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -left-6 top-6 w-full h-full rounded-[2rem] bg-[#d4a373]/10"></div>
+
+        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border border-white/10">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" class="w-full h-[650px] object-cover" alt="Restaurant" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-24 px-6 bg-[#120d0a]">
+    <div class="max-w-7xl mx-auto text-center">
+      <p class="text-[#d4a373] uppercase tracking-[0.3em] font-semibold">Menu</p>
+      <h3 class="text-5xl font-bold mt-4">Signature Dishes</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Grilled Steak</h4>
+          <p class="text-slate-400 mt-4">Premium grilled steak served with signature sauce.</p>
+          <p class="text-[#d4a373] text-xl font-bold mt-6">₹899</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Creamy Pasta</h4>
+          <p class="text-slate-400 mt-4">Fresh pasta with creamy white sauce and herbs.</p>
+          <p class="text-[#d4a373] text-xl font-bold mt-6">₹499</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Chef Special Pizza</h4>
+          <p class="text-slate-400 mt-4">Wood-fired pizza with gourmet toppings.</p>
+          <p class="text-[#d4a373] text-xl font-bold mt-6">₹699</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Chocolate Lava Cake</h4>
+          <p class="text-slate-400 mt-4">Warm dessert served with ice cream.</p>
+          <p class="text-[#d4a373] text-xl font-bold mt-6">₹299</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+```
